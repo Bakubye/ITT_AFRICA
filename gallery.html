@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Gallery | ITT Africa, Bugiri, Uganda</title>
+  <meta name="description" content="Photos of the ITT Africa campus, skills laboratory, computer lab, library and classrooms in Bugiri, Uganda.">
+  <meta property="og:title" content="Campus Gallery | ITT Africa, Bugiri, Uganda">
+  <meta property="og:description" content="Photos of the ITT Africa campus, skills laboratory, computer lab, library and classrooms in Bugiri, Uganda.">
+  <meta property="og:image" content="images/hero-campus.jpg">
+  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#0047ab">
+  <link rel="icon" type="image/jpeg" href="images/logo.jpeg">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header>
+    <div class="container">
+      <h1 class="logo">
+        <a href="index.html">
+          <img src="images/logo.jpeg" alt="ITT AFRICA Logo">
+          <span>ITT Africa</span>
+        </a>
+      </h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+        </ul>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <!-- Gallery Hero -->
+    <section class="hero" style="background: linear-gradient(rgba(10, 10, 20, 0.55), rgba(0, 40, 100, 0.6)), url('images/gate.jpg') no-repeat center center/cover; min-height: 40vh; height: auto; padding: 4rem 2rem;">
+      <div class="hero-text">
+        <h2>Our Campus Gallery</h2>
+        <p class="lead" style="font-size: 1.4rem; font-weight: 700; color: var(--accent); letter-spacing: 2px; text-transform: uppercase;">A Visual Journey of ITT Africa</p>
+      </div>
+    </section>
+
+    <!-- Filters Section -->
+    <div class="gallery-filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="health">Health Sciences</button>
+      <button class="filter-btn" data-filter="tech">Technology</button>
+      <button class="filter-btn" data-filter="entrepreneurship">Entrepreneurship & Innovation</button>
+      <button class="filter-btn" data-filter="campus">Campus & Community</button>
+    </div>
+
+    <!-- Gallery Grid -->
+    <section style="max-width: 1200px; margin: 0 auto 5rem auto; padding: 0 1rem;">
+      <div class="gallery-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem;">
+        <div class="gallery-item-wrapper" data-category="health" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/facilities-skills-lab.jpg" alt="Skills laboratory">
+            <div class="gallery-caption">Skills laboratory</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="health" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/facilities-anatomy.jpg" alt="Anatomy models for practical lessons">
+            <div class="gallery-caption">Anatomy models for practical lessons</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="health" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/facilities-models.jpg" alt="Demonstration models and equipment">
+            <div class="gallery-caption">Demonstration models and equipment</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="health" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/midwifery-practice.jpg" alt="Midwifery training models">
+            <div class="gallery-caption">Midwifery training models</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="health" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/nursing-practice.jpg" alt="Nursing practice mannequin">
+            <div class="gallery-caption">Nursing practice mannequin</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/facilities-library.jpg" alt="Library">
+            <div class="gallery-caption">Library</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/facilities-classroom.jpg" alt="Classroom">
+            <div class="gallery-caption">Classroom</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/campus-garden.jpg" alt="Campus garden and teaching blocks">
+            <div class="gallery-caption">Campus garden and teaching blocks</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/campus-corridor.jpg" alt="Covered walkway">
+            <div class="gallery-caption">Covered walkway</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/campus-block.jpg" alt="Teaching block">
+            <div class="gallery-caption">Teaching block</div>
+          </div>
+        </div>
+
+        
+        <div class="gallery-item-wrapper" data-category="health" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/IMG-20260713-WA0001.jpg" alt="Health Sciences Practical Session">
+            <div class="gallery-caption">Health Sciences Practical Session</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="tech" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/IMG-20260713-WA0002.jpg" alt="Computer & Tech Training Lab">
+            <div class="gallery-caption">Computer & Tech Training Lab</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="tech" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/IMG-20260713-WA0003.jpg" alt="Competency-Based Learning Exercises">
+            <div class="gallery-caption">Competency-Based Learning Exercises</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="health" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/IMG-20260713-WA0004.jpg" alt="Practical Nursing and Clinical Demo">
+            <div class="gallery-caption">Practical Nursing and Clinical Demo</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/IMG-20260713-WA0005.jpg" alt="Students Collaborative Discussion">
+            <div class="gallery-caption">Students Collaborative Discussion</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="entrepreneurship" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/IMG-20260713-WA0006.jpg" alt="Entrepreneurship Training Workshop">
+            <div class="gallery-caption">Entrepreneurship Training Workshop</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="entrepreneurship" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/IMG-20260713-WA0007.jpg" alt="Innovation and Problem Solving Tasks">
+            <div class="gallery-caption">Innovation and Problem Solving Tasks</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/IMG-20260713-WA0008.jpg" alt="ITT Africa Main Campus Life">
+            <div class="gallery-caption">ITT Africa Main Campus Life</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/IMG-20260713-WA0009.jpg" alt="Vocational Hands-On Exercises">
+            <div class="gallery-caption">Vocational Hands-On Exercises</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="health" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/IMG-20260713-WA0011.jpg" alt="Health & Sanitation Demonstrations">
+            <div class="gallery-caption">Health & Sanitation Demonstrations</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="tech" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/IMG-20260713-WA0012.jpg" alt="Digital Technology Workshop">
+            <div class="gallery-caption">Digital Technology Workshop</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/IMG-20260713-WA0013.jpg" alt="Empowering Vulnerable Youth Programs">
+            <div class="gallery-caption">Empowering Vulnerable Youth Programs</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="health" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/IMG-20260713-WA0014.jpg" alt="Professional Nursing Instruction">
+            <div class="gallery-caption">Professional Nursing Instruction</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="tech" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/IMG-20260713-WA0015.jpg" alt="Creative Designing & Technology Lab">
+            <div class="gallery-caption">Creative Designing & Technology Lab</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="entrepreneurship" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/IMG-20260713-WA0016.jpg" alt="Leadership Coaching and Mentorship">
+            <div class="gallery-caption">Leadership Coaching and Mentorship</div>
+          </div>
+        </div>
+
+        <!-- New Gallery Additions -->
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/galary/WhatsApp%20Image%202026-07-22%20at%206.23.53%20AM%20(1).jpeg" alt="ITT Africa Training Session">
+            <div class="gallery-caption">ITT Africa Training Session</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/galary/WhatsApp%20Image%202026-07-22%20at%206.23.53%20AM%20(2).jpeg" alt="Student Collaborative Learning">
+            <div class="gallery-caption">Student Collaborative Learning</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/galary/WhatsApp%20Image%202026-07-22%20at%206.23.53%20AM.jpeg" alt="Hands-on Practical Workshop">
+            <div class="gallery-caption">Hands-on Practical Workshop</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/galary/WhatsApp%20Image%202026-07-22%20at%206.23.54%20AM%20(1).jpeg" alt="Campus Interaction and Discussion">
+            <div class="gallery-caption">Campus Interaction and Discussion</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/galary/WhatsApp%20Image%202026-07-22%20at%206.23.54%20AM%20(2).jpeg" alt="Vocational Training Exercises">
+            <div class="gallery-caption">Vocational Training Exercises</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/galary/WhatsApp%20Image%202026-07-22%20at%206.23.54%20AM.jpeg" alt="Skills Development Demo">
+            <div class="gallery-caption">Skills Development Demo</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/galary/WhatsApp%20Image%202026-07-22%20at%206.23.55%20AM%20(1).jpeg" alt="Group Learning Activity">
+            <div class="gallery-caption">Group Learning Activity</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/galary/WhatsApp%20Image%202026-07-22%20at%206.23.55%20AM.jpeg" alt="Technical Demo Session">
+            <div class="gallery-caption">Technical Demo Session</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/galary/WhatsApp%20Image%202026-07-22%20at%206.25.06%20AM.jpeg" alt="Interactive Workshop Exercise">
+            <div class="gallery-caption">Interactive Workshop Exercise</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/galary/WhatsApp%20Image%202026-07-22%20at%206.27.48%20AM%20(1).jpeg" alt="Campus Innovation Activity">
+            <div class="gallery-caption">Campus Innovation Activity</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/galary/WhatsApp%20Image%202026-07-22%20at%206.27.48%20AM%20(2).jpeg" alt="Student Mentorship Session">
+            <div class="gallery-caption">Student Mentorship Session</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/galary/WhatsApp%20Image%202026-07-22%20at%206.27.48%20AM.jpeg" alt="ITT Africa Campus Life">
+            <div class="gallery-caption">ITT Africa Campus Life</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/galary/WhatsApp%20Image%202026-07-22%20at%206.27.49%20AM%20(1).jpeg" alt="Practical Skill Application">
+            <div class="gallery-caption">Practical Skill Application</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/galary/WhatsApp%20Image%202026-07-22%20at%206.27.49%20AM%20(2).jpeg" alt="Student Group Work">
+            <div class="gallery-caption">Student Group Work</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/galary/WhatsApp%20Image%202026-07-22%20at%206.27.49%20AM.jpeg" alt="Vocational Competency Training">
+            <div class="gallery-caption">Vocational Competency Training</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/galary/WhatsApp%20Image%202026-07-22%20at%207.01.55%20AM.jpeg" alt="Hands-on Learning Demonstration">
+            <div class="gallery-caption">Hands-on Learning Demonstration</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/galary/WhatsApp%20Image%202026-07-22%20at%207.01.56%20AM%20(1).jpeg" alt="Collaborative Training Activity">
+            <div class="gallery-caption">Collaborative Training Activity</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/galary/WhatsApp%20Image%202026-07-22%20at%207.01.56%20AM%20(2).jpeg" alt="Campus Community Event">
+            <div class="gallery-caption">Campus Community Event</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/galary/WhatsApp%20Image%202026-07-22%20at%207.01.56%20AM%20(3).jpeg" alt="Practical Skills Development">
+            <div class="gallery-caption">Practical Skills Development</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/galary/WhatsApp%20Image%202026-07-22%20at%207.01.56%20AM.jpeg" alt="Vocational Innovation Demo">
+            <div class="gallery-caption">Vocational Innovation Demo</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/galary/WhatsApp%20Image%202026-07-22%20at%207.02.27%20AM.jpeg" alt="Student Practical Exercises">
+            <div class="gallery-caption">Student Practical Exercises</div>
+          </div>
+        </div>
+
+        <div class="gallery-item-wrapper" data-category="campus" style="transition: opacity 0.4s ease, transform 0.4s ease; opacity: 1; transform: scale(1);">
+          <div class="gallery-item">
+            <img loading="lazy" decoding="async" src="images/galary/WhatsApp%20Image%202026-07-22%20at%207.04.08%20AM.jpeg" alt="ITT Africa Learning Environment">
+            <div class="gallery-caption">ITT Africa Learning Environment</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- JavaScript for Interactive Gallery Filtering -->
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const galleryItems = document.querySelectorAll('.gallery-item-wrapper');
+
+        filterBtns.forEach(btn => {
+          btn.addEventListener('click', () => {
+            filterBtns.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            const filterValue = btn.getAttribute('data-filter');
+
+            galleryItems.forEach(item => {
+              if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                item.style.display = 'block';
+                // Trigger reflow to enable transition
+                item.offsetHeight;
+                item.style.opacity = '1';
+                item.style.transform = 'scale(1)';
+              } else {
+                item.style.opacity = '0';
+                item.style.transform = 'scale(0.95)';
+                setTimeout(() => {
+                  if (item.style.opacity === '0') {
+                    item.style.display = 'none';
+                  }
+                }, 400);
+              }
+            });
+          });
+        });
+      });
+    </script>
+    <section class="gallery-videos" id="videos">
+      <span class="section-tagline">VIDEOS</span>
+      <h2>Watch Our Campus</h2>
+      <div class="video-grid">
+        <div class="video-card"><video controls preload="none" poster="videos/campus-walkthrough.jpg"><source src="videos/campus-walkthrough.mp4" type="video/mp4"></video><h3>Campus Walkthrough</h3><p>A walk around the buildings and walkways.</p></div>
+        <div class="video-card"><video controls preload="none" poster="videos/inside-our-facilities.jpg"><source src="videos/inside-our-facilities.mp4" type="video/mp4"></video><h3>Inside Our Facilities</h3><p>Skills laboratory, training rooms and sanitation facilities.</p></div>
+        <div class="video-card"><video controls preload="none" poster="videos/campus-tour-short.jpg"><source src="videos/campus-tour-short.mp4" type="video/mp4"></video><h3>Quick Campus Tour</h3><p>The compound, computer lab, library and training spaces.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-container">
+      <div class="footer-main-flex">
+        <div class="footer-best">
+          <h4>What We Do Best</h4>
+          <ul>
+            <li>Certificate in Nursing</li>
+            <li>Certificate in Midwifery</li>
+            <li>Practical Skills Training</li>
+            <li>Career Guidance & Support</li>
+            <li>Library & Computer Lab</li>
+          </ul>
+        </div>
+        <div class="footer-quick">
+          <h4>Quick Access</h4>
+          <ul>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="index.html">Home</a></li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h4>Follow Us</h4>
+          <div class="footer-social-icons">
+            <p><strong>Email:</strong> <a href="mailto:ittafrica@gmail.com">ittafrica@gmail.com</a></p>
+            <p><strong>Phone:</strong> <a href="tel:+256781190101">+256 (0)781 190 101</a></p>
+            <div class="footer-social-icons-grid">
+              <a href="#" title="Facebook (link coming soon)" aria-label="Facebook"><img loading="lazy" decoding="async" src="assets/facebook.svg" alt="Facebook" /></a>
+              <a href="#" title="X (link coming soon)" aria-label="X"><img loading="lazy" decoding="async" src="assets/square-x-twitter-brands-solid-full.svg" alt="X" /></a>
+              <a href="#" title="LinkedIn (link coming soon)" aria-label="LinkedIn"><img loading="lazy" decoding="async" src="assets/linkedin.svg" alt="LinkedIn" /></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Subscribe to Our Newsletter</h4>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email" required>
+            <button type="submit" class="btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 ITT Africa Institute of Health Sciences. All Rights Reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
